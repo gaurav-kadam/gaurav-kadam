@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋 I'm Gaurav Kadam
 
-<!--
-**gaurav-kadam/gaurav-kadam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Developer | Backend Developer  
+💻 Java | Python | Django | SQL | AWS  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technologies & Tools
+- Python
+- Django
+- Java
+- SQL
+- PostgreSQL
+- Git & GitHub
+- AWS
+
+---
+
+## 📌 Projects
+🔹 Kho-Kho Tournament Management System  
+🔹 AI Study Planner Web App  
+🔹 Dynamic Learning Platform  
+
+---
+
+## 📫 Connect With Me
+LinkedIn: https://linkedin.com/in/gaurav-kadam-286b37283  
+Email: gauravkadam6026@gmail.com
